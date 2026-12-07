@@ -50,7 +50,7 @@ export function Contact() {
     <section id="contact" className="contact-section" aria-labelledby="contact-title">
       <div className="page">
         <div className="contact-top mono">
-          <SectionLabel index="07" label="Contact" />
+          <SectionLabel index="06" label="Contact" />
           <span>Open channel / {new Date().getFullYear()}</span>
         </div>
 
@@ -123,7 +123,7 @@ export function Footer() {
     <footer className="site-footer">
       <div className="page footer-inner">
         <span>© {new Date().getFullYear()} Yash Chaudhary</span>
-        <span>Quiet infrastructure for noisy problems.</span>
+        <span>Spring Boot systems for live traffic.</span>
         <span>
           Tumkur, IN / <LocalClock />
         </span>

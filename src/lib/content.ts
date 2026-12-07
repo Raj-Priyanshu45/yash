@@ -3,7 +3,7 @@ export const profile = {
   shortName: "YC",
   role: "Backend developer",
   focus: "Spring Boot systems & real-time APIs",
-  tagline: "Quiet infrastructure for noisy problems.",
+  tagline: "Spring Boot systems for live traffic.",
   location: "Tumkur, Karnataka, India",
   email: "yash01gzb@gmail.com",
   links: {
@@ -24,7 +24,7 @@ export const navigation = [
   { id: "experience", label: "Experience", number: "02" },
   { id: "work", label: "Work", number: "03" },
   { id: "stack", label: "Stack", number: "04" },
-  { id: "contact", label: "Contact", number: "07" },
+  { id: "contact", label: "Contact", number: "06" },
 ] as const;
 
 export const experience = [
@@ -186,13 +186,6 @@ export const skills = [
       "DSA",
     ],
   },
-] as const;
-
-export const signals = [
-  { value: "400+", label: "Students reached", note: "Technical events & workshops" },
-  { value: "5+", label: "Technical events", note: "Coordinated with AI Brewary" },
-  { value: "3+", label: "Management events", note: "Coordinated with Quizzing" },
-  { value: "8.84", label: "CGPA / 10", note: "Information Science & Engineering" },
 ] as const;
 
 export const marqueeItems = [

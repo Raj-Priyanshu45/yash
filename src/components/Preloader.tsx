@@ -34,68 +34,76 @@ export function Preloader({ onDone, reducedMotion }: PreloaderProps) {
     };
 
     const counter = { value: 0 };
-    const timeline = gsap.timeline({ onComplete: finish });
+    let timeline: gsap.core.Timeline | undefined;
 
-    timeline
-      .from(".preloader-brand, .preloader-skip", {
-        opacity: 0,
-        y: -10,
-        duration: 0.4,
-        stagger: 0.06,
-        ease: "power2.out",
-      })
-      .from(
-        ".preloader-label",
-        { opacity: 0, y: 26, duration: 0.55, ease: "power3.out" },
-        "<",
-      )
-      .to(
-        counter,
-        {
-          value: 100,
-          duration: 1.05,
-          ease: "none",
-          onUpdate: () => {
-            if (countRef.current) {
-              countRef.current.textContent = String(Math.round(counter.value)).padStart(3, "0");
-            }
-            if (progressRef.current) {
-              gsap.set(progressRef.current, { scaleX: counter.value / 100 });
+    const context = gsap.context(() => {
+      timeline = gsap.timeline({ onComplete: finish });
+
+      timeline
+        .from(".preloader-brand, .preloader-skip", {
+          opacity: 0,
+          y: -10,
+          duration: 0.4,
+          stagger: 0.06,
+          ease: "power2.out",
+        })
+        .from(
+          ".preloader-label",
+          { opacity: 0, y: 26, duration: 0.55, ease: "power3.out" },
+          "<",
+        )
+        .to(
+          counter,
+          {
+            value: 100,
+            duration: 1.05,
+            ease: "none",
+            onUpdate: () => {
+              if (countRef.current) {
+                countRef.current.textContent = String(Math.round(counter.value)).padStart(3, "0");
+              }
+              if (progressRef.current) {
+                gsap.set(progressRef.current, { scaleX: counter.value / 100 });
+              }
+            },
+          },
+          "<0.15",
+        )
+        .to(
+          ".preloader-top, .preloader-center, .preloader-bottom",
+          { opacity: 0, duration: 0.28, ease: "power2.out" },
+          ">-0.12",
+        )
+        .call(
+          () => {
+            if (!finishedRef.current) {
+              finishedRef.current = true;
+              onDone();
             }
           },
-        },
-        "<0.15",
-      )
-      .to(".preloader-content", { opacity: 0, duration: 0.28, ease: "power2.out" }, ">-0.12")
-      .call(
-        () => {
-          if (!finishedRef.current) {
-            finishedRef.current = true;
-            onDone();
-          }
-        },
-        undefined,
-        ">-0.46",
-      )
-      .to(
-        ".preloader-band--top",
-        { yPercent: -100, duration: 0.72, ease: "expo.inOut" },
-        "<",
-      )
-      .to(
-        ".preloader-band--bottom",
-        { yPercent: 100, duration: 0.72, ease: "expo.inOut" },
-        "<",
-      )
-      .call(() => {
-        finishedRef.current = true;
-        setGone(true);
-      });
+          undefined,
+          ">-0.46",
+        )
+        .to(
+          ".preloader-band--top",
+          { yPercent: -100, duration: 0.72, ease: "expo.inOut" },
+          "<",
+        )
+        .to(
+          ".preloader-band--bottom",
+          { yPercent: 100, duration: 0.72, ease: "expo.inOut" },
+          "<",
+        )
+        .call(() => {
+          finishedRef.current = true;
+          setGone(true);
+        });
+    }, root);
 
     const skip = () => {
       if (finishedRef.current) return;
       finishedRef.current = true;
-      timeline.kill();
+      timeline?.kill();
       onDone();
       setGone(true);
     };
@@ -108,14 +116,21 @@ export function Preloader({ onDone, reducedMotion }: PreloaderProps) {
     return () => {
       window.clearTimeout(fallback);
       skipButton?.removeEventListener("click", skip);
-      timeline.kill();
+      timeline?.kill();
+      context.revert();
     };
   }, [onDone, reducedMotion]);
 
   if (gone) return null;
 
   return (
-    <div ref={rootRef} className="preloader" aria-label="Loading Yash Chaudhary portfolio">
+    <div
+      ref={rootRef}
+      className="preloader"
+      role="status"
+      aria-live="polite"
+      aria-label="Loading Yash Chaudhary portfolio"
+    >
       <div className="preloader-band preloader-band--top" aria-hidden="true" />
       <div className="preloader-band preloader-band--bottom" aria-hidden="true" />
       <div className="preloader-content">

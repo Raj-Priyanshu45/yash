@@ -12,17 +12,14 @@ export function Skills() {
           <div>
             <h2 id="stack-title" className="section-title" data-reveal="heading">
               <span className="line-mask">
-                <span className="line-mask-inner">The operating</span>
+                <span className="line-mask-inner">Operating</span>
               </span>
               <span className="line-mask">
-                <span className="line-mask-inner">
-                  <em>stack.</em>
-                </span>
+                <span className="line-mask-inner">stack.</span>
               </span>
             </h2>
             <p className="section-intro" data-reveal="fade">
-              Tools chosen for the work, not the logo wall. The through-line is simple: make the
-              backend observable, the data honest and the delivery repeatable.
+              The Java and Spring tools used across the three builds above.
             </p>
           </div>
         </div>
@@ -42,7 +39,7 @@ export function Skills() {
 
         <div className="skills-foot">
           <span>{String(skills.length).padStart(2, "0")} groups / {String(total).padStart(2, "0")} entries</span>
-          <span>Selected for usefulness, not decoration</span>
+          <span>Used across the three builds above</span>
         </div>
       </div>
     </section>

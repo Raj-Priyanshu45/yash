@@ -17,7 +17,7 @@ try {
   console.log("SSR_OK", markup.length);
   for (const text of [
     "Yash Chaudhary",
-    "Quiet infrastructure for noisy problems.",
+    "Spring Boot systems for live traffic.",
     "ChatCom",
     "Spring Boot",
     "8.84",

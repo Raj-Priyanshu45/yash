@@ -10,17 +10,15 @@ export function Experience() {
           <div>
             <h2 id="experience-title" className="section-title" data-reveal="heading">
               <span className="line-mask">
-                <span className="line-mask-inner">Where I’ve</span>
+                <span className="line-mask-inner">Club work and</span>
               </span>
               <span className="line-mask">
-                <span className="line-mask-inner">
-                  worked the <em>room.</em>
-                </span>
+                <span className="line-mask-inner">coordination.</span>
               </span>
             </h2>
             <p className="section-intro" data-reveal="fade">
-              Club work, not résumé filler: organising technical programming, keeping shared
-              engineering workflows moving and making room for people to build.
+              At AI Brewary and Quizzing I coordinated events, kept schedules moving and worked
+              with the club’s project team.
             </p>
           </div>
         </div>

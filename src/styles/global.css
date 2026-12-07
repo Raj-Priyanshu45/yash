@@ -234,7 +234,7 @@ main:focus {
   position: fixed;
   top: 0;
   left: 0;
-  z-index: 200;
+  z-index: 400;
   pointer-events: none;
   border-radius: 50%;
   opacity: 0;
@@ -307,12 +307,12 @@ html.has-custom-cursor [role="button"] {
 }
 
 .preloader-content {
-  position: relative;
-  z-index: 1;
   display: contents;
 }
 
 .preloader-top {
+  position: relative;
+  z-index: 1;
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
@@ -350,6 +350,8 @@ html.has-custom-cursor [role="button"] {
 }
 
 .preloader-center {
+  position: relative;
+  z-index: 1;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -379,6 +381,8 @@ html.has-custom-cursor [role="button"] {
 }
 
 .preloader-bottom {
+  position: relative;
+  z-index: 1;
   display: grid;
   grid-template-columns: 1fr auto;
   align-items: end;
@@ -2080,68 +2084,6 @@ html.has-custom-cursor [role="button"] {
   .education-score {
     justify-self: start;
     text-align: left;
-  }
-}
-
-/* ——— Signals ——— */
-.signals-section {
-  border-top: 1px solid var(--line);
-}
-
-.signals-grid {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  border-top: 1px solid var(--line-2);
-}
-
-.signal-card {
-  position: relative;
-  border-right: 1px solid var(--line);
-  padding: clamp(1.5rem, 3vw, 2.5rem) clamp(0.75rem, 2vw, 1.5rem) clamp(1.5rem, 3vw, 2.5rem) 0;
-}
-
-.signal-card:last-child {
-  border-right: 0;
-}
-
-.signal-value {
-  margin: 0;
-  color: var(--acid);
-  font-family: var(--display);
-  font-size: clamp(3.4rem, 7vw, 7.4rem);
-  line-height: 0.7;
-  letter-spacing: -0.065em;
-}
-
-.signal-label {
-  margin: 1.1rem 0 0;
-  color: var(--bone);
-  font-size: 0.82rem;
-  font-weight: 500;
-  line-height: 1.4;
-}
-
-.signal-note {
-  margin: 0.35rem 0 0;
-  color: var(--muted-2);
-  font-family: var(--mono);
-  font-size: 0.53rem;
-  letter-spacing: 0.06em;
-  line-height: 1.6;
-  text-transform: uppercase;
-}
-
-@media (max-width: 850px) {
-  .signals-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .signal-card:nth-child(2) {
-    border-right: 0;
-  }
-
-  .signal-card:nth-child(-n + 2) {
-    border-bottom: 1px solid var(--line);
   }
 }
 

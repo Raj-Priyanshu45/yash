@@ -19,8 +19,8 @@ export function About() {
               </span>
             </h2>
             <p className="section-intro" data-reveal="fade">
-              I like the parts users rarely see but always feel: identity boundaries that hold,
-              messages that arrive live and gateways that stay calm under load.
+              I’m an ISE student at SIT. Most of my work is backend: authentication, message
+              delivery, service routing and the records behind each request.
             </p>
           </div>
         </div>
@@ -29,30 +29,26 @@ export function About() {
           <div>
             <blockquote className="about-quote" data-reveal="heading">
               <span className="line-mask">
-                <span className="line-mask-inner">Reliability is a</span>
+                <span className="line-mask-inner">When something</span>
               </span>
               <span className="line-mask">
-                <span className="line-mask-inner">design decision,</span>
+                <span className="line-mask-inner">fails, the trail</span>
               </span>
               <span className="line-mask">
-                <span className="line-mask-inner">
-                  not a <em>retrofit.</em>
-                </span>
+                <span className="line-mask-inner">should tell you where.</span>
               </span>
             </blockquote>
 
             <div className="about-copy">
               <p>
                 I’m Yash, an Information Science engineering student at Siddaganga Institute of
-                Technology. I work in Java and Spring Boot, building the parts users rarely see:
-                real-time messaging, authentication boundaries, service routing and the data models
-                that hold it all together.
+                Technology. I work in Java and Spring Boot on real-time messaging, authentication
+                boundaries, service routing and the data models behind them.
               </p>
               <p>
-                My work sits between reliability and clarity — a chat backend that keeps every
-                message in its room, a commerce API that respects every role, an API gateway that
-                limits and traces every routed call. Good systems explain themselves when something
-                goes wrong.
+                The three projects here cover a WebSocket chat backend, a multi-role commerce API
+                and an API gateway. All three depend on clear ownership, reliable state and logs
+                that show what happened.
               </p>
             </div>
           </div>

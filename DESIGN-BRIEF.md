@@ -110,10 +110,7 @@ The one light section. Bone background, ink text, 12-column guide lines and a ty
 ### 06 — Education
 Siddaganga Institute of Technology, B.E. Information Science and Engineering, 2024–Present. A large `8.84` CGPA object anchors the composition.
 
-### 07 — Recorded signals
-Four evidence cards drawn from the supplied resume material: 400+ students reached, 5+ technical events, 3+ management events, 8.84 CGPA. No invented testimonials, clients or metrics.
-
-### 08 — Contact
+### 07 — Contact
 Large closing statement, oversized email link, copy control, LinkedIn, LeetCode and GitHub. The resume PDF link has been removed. Footer includes location and a live IST clock.
 
 ---
@@ -186,9 +183,9 @@ Rejected: it over-weighted the gateway project and lost the broader backend-engi
 | GitHub URL | Uses `https://github.com/Raj-Priyanshu45` from `devXres.pdf`. |
 | Project URLs | ChatCom links to its supplied live demo; other projects use a truthful `mailto:` walkthrough request. |
 | Resume button | Removed from the hero, mobile menu and contact links by instruction. |
-| No certifications in resume | Replaced a certifications list with a truthful “Recorded signals” section using resume facts. |
+| Duplicated resume facts | Removed the old Signals section; its four cards repeated experience and CGPA already shown elsewhere. |
 | No headshot / project imagery | Used code-native schematics and typography; no placeholder portraits or stock images. |
-| No explicit tagline | Wrote “Quiet infrastructure for noisy problems.” to match the systems/observability thesis. |
+| No explicit tagline | Wrote “Spring Boot systems for live traffic.” to describe the current backend focus in plain language. |
 | No explicit design tokens | Defined the ink/bone/acid system and hard-edged technical-print scale in CSS variables and Tailwind config. |
 
 ---
@@ -237,7 +234,6 @@ Rejected: it over-weighted the gateway project and lost the broader backend-engi
     │   ├── Projects.tsx
     │   ├── Schematics.tsx
     │   ├── SectionLabel.tsx
-    │   ├── Signals.tsx
     │   └── Skills.tsx
     ├── hooks/
     │   ├── useIsomorphicLayoutEffect.ts

@@ -75,14 +75,12 @@ export function Projects() {
                 <span className="line-mask-inner">Selected</span>
               </span>
               <span className="line-mask">
-                <span className="line-mask-inner">
-                  <em>builds.</em> Real systems.
-                </span>
+                <span className="line-mask-inner">Spring Boot builds.</span>
               </span>
             </h2>
             <p className="section-intro" data-reveal="fade">
-              Backend work with a bias toward traceability: every message leaves a record, every
-              route has a boundary, every permission has a reason.
+              Three backend systems: a real-time chat service, a multi-role commerce API and a
+              resilient API gateway.
             </p>
           </div>
         </div>

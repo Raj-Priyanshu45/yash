@@ -39,8 +39,51 @@ export function Hero({ introReady, reducedMotion }: HeroProps) {
     const hero = heroRef.current;
     if (!hero) return;
 
+    const media = gsap.matchMedia();
+
     const context = gsap.context(() => {
-      const timeline = gsap.timeline({ defaults: { ease: "expo.out" } });
+      const timeline = gsap.timeline({
+        defaults: { ease: "expo.out" },
+        onComplete: () => {
+          media.add("(min-width: 768px) and (prefers-reduced-motion: no-preference)", () => {
+            const scrollTimeline = gsap.timeline({
+              scrollTrigger: {
+                trigger: hero,
+                start: "top top",
+                end: "+=68%",
+                pin: true,
+                scrub: 0.7,
+                anticipatePin: 1,
+                invalidateOnRefresh: true,
+              },
+            });
+
+            scrollTimeline
+              .to(".hero-line--one .hero-line-inner", { xPercent: -14, yPercent: -7, opacity: 0.16, ease: "none" }, 0)
+              .to(".hero-line--two .hero-line-inner", { xPercent: 11, yPercent: 7, opacity: 0.09, ease: "none" }, 0)
+              .to(".hero-status", { y: -42, opacity: 0, ease: "none" }, 0)
+              .to(".hero-foot", { y: -38, opacity: 0, ease: "none" }, 0)
+              .to(".hero-signal", { scale: 1.12, opacity: 0, ease: "none" }, 0)
+              .to(".hero-meta", { opacity: 0, y: -20, ease: "none" }, 0);
+          });
+
+          media.add("(max-width: 767px) and (prefers-reduced-motion: no-preference)", () => {
+            gsap.to(".hero-title", {
+              yPercent: -9,
+              opacity: 0.3,
+              ease: "none",
+              scrollTrigger: {
+                trigger: hero,
+                start: "top top",
+                end: "+=65%",
+                scrub: 0.7,
+              },
+            });
+          });
+
+          ScrollTrigger.refresh();
+        },
+      });
 
       timeline
         .to(".hero-line-inner", { yPercent: 0, duration: 1.2, stagger: 0.085 }, 0)
@@ -51,46 +94,7 @@ export function Hero({ introReady, reducedMotion }: HeroProps) {
           { opacity: 1, clipPath: "inset(0 0 0% 0)", duration: 0.85, ease: "power3.out" },
           0.62,
         );
-
-      ScrollTrigger.refresh();
     }, hero);
-
-    const media = gsap.matchMedia();
-    media.add("(min-width: 768px) and (prefers-reduced-motion: no-preference)", () => {
-      const timeline = gsap.timeline({
-        scrollTrigger: {
-          trigger: hero,
-          start: "top top",
-          end: "+=68%",
-          pin: true,
-          scrub: 0.7,
-          anticipatePin: 1,
-          invalidateOnRefresh: true,
-        },
-      });
-
-      timeline
-        .to(".hero-line--one .hero-line-inner", { xPercent: -14, yPercent: -7, opacity: 0.16, ease: "none" }, 0)
-        .to(".hero-line--two .hero-line-inner", { xPercent: 11, yPercent: 7, opacity: 0.09, ease: "none" }, 0)
-        .to(".hero-status", { y: -42, opacity: 0, ease: "none" }, 0)
-        .to(".hero-foot", { y: -38, opacity: 0, ease: "none" }, 0)
-        .to(".hero-signal", { scale: 1.12, opacity: 0, ease: "none" }, 0)
-        .to(".hero-meta", { opacity: 0, y: -20, ease: "none" }, 0);
-    });
-
-    media.add("(max-width: 767px) and (prefers-reduced-motion: no-preference)", () => {
-      gsap.to(".hero-title", {
-        yPercent: -9,
-        opacity: 0.3,
-        ease: "none",
-        scrollTrigger: {
-          trigger: hero,
-          start: "top top",
-          end: "+=65%",
-          scrub: 0.7,
-        },
-      });
-    });
 
     return () => {
       media.revert();
@@ -250,11 +254,11 @@ export function Hero({ introReady, reducedMotion }: HeroProps) {
               {profile.role} / {profile.focus}
             </span>
             <p className="hero-tagline" data-hero-fade>
-              Quiet infrastructure for noisy problems.
+              Spring Boot systems for live traffic.
             </p>
             <p className="hero-description" data-hero-fade>
-              Java and Spring Boot services for real-time messaging, role-bound commerce and
-              gateways that stay legible when the system is under load.
+              I build real-time messaging, multi-role commerce and gateway services in Java 21,
+              with auth and observability wired in from the start.
             </p>
             <div className="hero-actions" data-hero-fade>
               <a className="button button--solid" href="#work" data-magnetic>
@@ -279,8 +283,8 @@ export function Hero({ introReady, reducedMotion }: HeroProps) {
               <strong>B.E. ISE / SIT</strong>
             </div>
             <div className="hero-aside-line">
-              <span>CGPA</span>
-              <strong>{profile.education.cgpa} / 10</strong>
+              <span>Core</span>
+              <strong>Java 21 / Spring Boot</strong>
             </div>
             <div className="hero-aside-line">
               <span>Clubs</span>

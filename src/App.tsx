@@ -10,7 +10,6 @@ import { Marquee } from "./components/Marquee";
 import { Nav } from "./components/Nav";
 import { Preloader } from "./components/Preloader";
 import { Projects } from "./components/Projects";
-import { Signals } from "./components/Signals";
 import { Skills } from "./components/Skills";
 import { useLenis } from "./hooks/useLenis";
 import { useReducedMotion } from "./hooks/useReducedMotion";
@@ -49,7 +48,6 @@ export default function App() {
         <Projects />
         <Skills />
         <Education />
-        <Signals />
         <Contact />
       </main>
 

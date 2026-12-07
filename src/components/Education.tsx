@@ -10,12 +10,10 @@ export function Education() {
           <div>
             <h2 id="education-title" className="section-title" data-reveal="heading">
               <span className="line-mask">
-                <span className="line-mask-inner">The formal</span>
+                <span className="line-mask-inner">Education</span>
               </span>
               <span className="line-mask">
-                <span className="line-mask-inner">
-                  <em>record.</em>
-                </span>
+                <span className="line-mask-inner">record.</span>
               </span>
             </h2>
           </div>
@@ -40,8 +38,8 @@ export function Education() {
               </span>
             </h3>
             <p className="education-degree" data-reveal="fade">
-              {profile.education.degree}. A foundation in systems, data and the engineering
-              decisions that make software hold together.
+              {profile.education.degree}. Coursework in information science, with projects focused
+              on backend systems and data.
             </p>
           </div>
 

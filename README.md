@@ -39,13 +39,13 @@ Production output is written to `dist/`.
 - Build command: `npm run build`
 - Publish directory: `dist`
 
-No environment variables or server functions are required.
+No runtime environment variables or server functions are required. An optional build-time `VITE_SITE_URL` controls the generated canonical and social URLs.
 
-Before the public launch, set the production domain in `index.html` for `og:url` and a canonical link, and make the Open Graph/Twitter image URLs absolute. Those values are intentionally omitted because no deployment domain was supplied.
+Before the public launch, replace the `SITE_URL` TODO in `vite.config.ts` or set `VITE_SITE_URL` in the deployment environment. The build injects absolute `og:url`, `og:image`, `twitter:image` and canonical URLs from that value.
 
 ## Edit content
 
-All profile, link, project, experience, skill and signal content lives in `src/lib/content.ts`. The resume download link has been removed by request.
+All profile, link, project, experience and skill content lives in `src/lib/content.ts`. The resume download link has been removed by request.
 
 ## Assets
 

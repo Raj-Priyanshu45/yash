@@ -164,19 +164,6 @@ export function useSiteMotion(ready: boolean, reducedMotion: boolean) {
         },
       });
 
-      gsap.from(".signal-card", {
-        opacity: 0,
-        y: 28,
-        duration: 0.85,
-        stagger: 0.1,
-        ease: "power3.out",
-        scrollTrigger: {
-          trigger: ".signals-grid",
-          start: "top 86%",
-          once: true,
-        },
-      });
-
       gsap.from(".contact-title .line-mask-inner", {
         yPercent: 115,
         duration: 1.15,
