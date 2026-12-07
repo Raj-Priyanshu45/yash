@@ -1,0 +1,60 @@
+# Yash Chaudhary — Portfolio
+
+A static, motion-led portfolio for Yash Chaudhary, built with Vite, React, TypeScript, Tailwind CSS, GSAP/ScrollTrigger and Lenis.
+
+The visual direction is a backend signal system: a near-black field, warm bone type, acid-green telemetry, self-hosted Instrument Serif display type, Geist interface type and code-native monitoring schematics. No stock imagery, no backend, no invented metrics.
+
+## Run
+
+```bash
+npm install
+npm run dev
+```
+
+This portfolio is self-contained in `yash-portfolio/`; run all commands from this directory. `vite.config.ts` explicitly limits dependency scanning and the production entry to this portfolio's `index.html`, so parent workspace projects cannot be pulled into the app.
+
+Open the URL printed by Vite (normally `http://localhost:5173`).
+
+## Check and build
+
+```bash
+npm run typecheck
+npm run smoke
+npm run build
+npm run preview
+```
+
+Production output is written to `dist/`.
+
+## Deploy
+
+### Vercel
+
+- Framework preset: Vite
+- Build command: `npm run build`
+- Output directory: `dist`
+
+### Netlify
+
+- Build command: `npm run build`
+- Publish directory: `dist`
+
+No environment variables or server functions are required.
+
+Before the public launch, set the production domain in `index.html` for `og:url` and a canonical link, and make the Open Graph/Twitter image URLs absolute. Those values are intentionally omitted because no deployment domain was supplied.
+
+## Edit content
+
+All profile, link, project, experience, skill and signal content lives in `src/lib/content.ts`. The resume download link has been removed by request.
+
+## Assets
+
+- Display type: Instrument Serif (self-hosted, OFL)
+- Interface type: Geist (self-hosted, OFL)
+- Texture: generated inline SVG grain
+- Schematics: hand-built SVG, no bitmap project art
+- OG image: `public/og-image.png` (source also kept in `public/og-image.svg`)
+
+## Important source note
+
+The design PDF referenced in the brief was not present in the workspace. The visual system uses the supplied heavy-animation brief and the existing `Heavy_Animation_Website_Instructions` bundle. The latest technical content, projects and CGPA come from `devXres.pdf`; Yash's identity, email, LinkedIn, LeetCode and experience are retained as requested. The full extraction and decisions are documented in `DESIGN-BRIEF.md`.

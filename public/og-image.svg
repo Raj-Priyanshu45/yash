@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0a0b09"/>
+  <g stroke="#2c3127" stroke-width="1">
+    <path d="M80 0v630M1120 0v630M0 96h1200M0 534h1200"/>
+  </g>
+  <g fill="#a4a797" font-family="monospace" font-size="16" letter-spacing="3">
+    <text x="80" y="62">YC / BACKEND SYSTEMS / 2026</text>
+    <text x="852" y="62">TUMKUR, IN</text>
+    <text x="80" y="584">SPRING BOOT / WEBSOCKET / REDIS / OBSERVABILITY</text>
+    <text x="990" y="584">001</text>
+  </g>
+  <text x="72" y="315" fill="#eee9dc" font-family="Georgia, 'Times New Roman', serif" font-size="190" letter-spacing="-8">YASH</text>
+  <text x="72" y="478" fill="#eee9dc" font-family="Georgia, 'Times New Roman', serif" font-size="190" letter-spacing="-8">CHAUDHARY</text>
+  <circle cx="1088" cy="274" r="8" fill="#c8f169"/>
+  <path d="M1088 282v46" stroke="#c8f169" stroke-width="2"/>
+  <text x="1046" y="360" fill="#c8f169" font-family="monospace" font-size="15" letter-spacing="2">NOMINAL</text>
+</svg>
