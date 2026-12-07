@@ -19,8 +19,8 @@ export function About() {
               </span>
             </h2>
             <p className="section-intro" data-reveal="fade">
-              I’m an ISE student at SIT. Most of my work is backend: authentication, message
-              delivery, service routing and the records behind each request.
+              Most of my work is backend: authentication, message delivery, service routing and
+              the records behind each request.
             </p>
           </div>
         </div>

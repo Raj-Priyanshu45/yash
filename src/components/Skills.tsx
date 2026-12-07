@@ -39,7 +39,6 @@ export function Skills() {
 
         <div className="skills-foot">
           <span>{String(skills.length).padStart(2, "0")} groups / {String(total).padStart(2, "0")} entries</span>
-          <span>Used across the three builds above</span>
         </div>
       </div>
     </section>

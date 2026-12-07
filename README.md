@@ -33,6 +33,7 @@ Production output is written to `dist/`.
 - Framework preset: Vite
 - Build command: `npm run build`
 - Output directory: `dist`
+- Add `VITE_SITE_URL` under Project Settings → Environment Variables, then redeploy. It is a build-time value, so changing it does not affect the existing deployment until a new build runs.
 
 ### Netlify
 

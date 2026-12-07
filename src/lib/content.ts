@@ -2,7 +2,7 @@ export const profile = {
   name: "Yash Chaudhary",
   shortName: "YC",
   role: "Backend developer",
-  focus: "Spring Boot systems & real-time APIs",
+  focus: "Real-time APIs & secure services",
   tagline: "Spring Boot systems for live traffic.",
   location: "Tumkur, Karnataka, India",
   email: "yash01gzb@gmail.com",
